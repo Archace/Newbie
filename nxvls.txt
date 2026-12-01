@@ -104,3 +104,6 @@
 @@||play.googleapis.com^
 @@||android.clients.google.com^
 @@||clients3.google.com^
+@@||esm.sh
+@@||firebaselogging.googleapis.com^
+@@||b.scorecardresearch.com^
