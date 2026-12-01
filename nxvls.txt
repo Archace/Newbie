@@ -96,8 +96,6 @@
 @@||firebaseinstallations.googleapis.com^
 @@||fcm.googleapis.com^
 @@||identitytoolkit.googleapis.com^
-@@||kk.vaudona.com^
-@@||orbsdiacle.com^
 @@||scripts.cleverwebserver.com^
 @@||securetoken.googleapis.com^
 @@||www.googleapis.com^
@@ -107,3 +105,5 @@
 @@||esm.sh
 @@||firebaselogging.googleapis.com^
 @@||b.scorecardresearch.com^
+@@||kk.vaudona.com^
+@@||orbsdiacle.com^
