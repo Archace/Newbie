@@ -109,3 +109,6 @@
 @@||orbsdiacle.com^
 @@||adsboosters.xyz^
 @@||cleverwebserver.com^
+@@||clarity.ms^
+@@||ae.bollocksulfas.com^
+@@||static.cloudflareinsights.com
