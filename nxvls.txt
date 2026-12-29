@@ -1,7 +1,7 @@
 [Archace]
 ! Title: Bypass Anti Adblock (Nexvils)
 ! Version: 20240919
-! Last modified: 20 Februari 2026 11.40 WIB
+! Last modified: 30 Desember 2026 11.40 WIB
 ! Homepage: https://github.com/Archace/Newbie/
 !
 
@@ -107,3 +107,4 @@
 @@||b.scorecardresearch.com^
 @@||kk.vaudona.com^
 @@||orbsdiacle.com^
+@@||adsboosters.xyz^
