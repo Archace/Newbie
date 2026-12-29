@@ -112,3 +112,4 @@
 @@||clarity.ms^
 @@||ae.bollocksulfas.com^
 @@||static.cloudflareinsights.com
+@@||safelinkearn.com^
