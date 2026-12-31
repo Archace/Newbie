@@ -3,6 +3,7 @@
 ! Version: 20240919
 ! Last modified: 30 Desember 2026 11.40 WIB
 ! Homepage: https://github.com/Archace/Newbie/
+!
 
 ||tsyndicate.com^
 ||magsrv.com^
@@ -68,7 +69,7 @@
 ||firebaseremoteconfig.googleapis.com^
 ||app-measurement.com^
 ||googleleadservices.com^
-
+!
 @@||www3.doubleclick.net^
 @@||www3.yahoo.com^
 @@||gplinks.in^
